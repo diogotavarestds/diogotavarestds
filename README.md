@@ -1,76 +1,76 @@
 # Diogo Tavares da Silva
 
-**Português** | [English](https://github.com/diogotavarestds/diogotavarestds/blob/main/README.en.md)
+**English** | [Português](https://github.com/diogotavarestds/diogotavarestds/blob/main/README.pt-BR.md)
 
-**DevOps | Infraestrutura | Integração de Sistemas | Sustentação de Ambientes Críticos**
+**DevOps | Infrastructure | Systems Integration | Critical Environment Support**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-tavares-da-silva-1a031026/)
-[![Projeto AlertMonitoring](https://img.shields.io/badge/Projeto-AlertMonitoring-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProjetoDevSecOps/AlertMonitoring)
+[![AlertMonitoring project](https://img.shields.io/badge/Project-AlertMonitoring-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProjetoDevSecOps/AlertMonitoring)
 
-Profissional de TI com mais de 17 anos de experiência. Trabalho com CI/CD, servidores de aplicação, integrações entre sistemas e investigação de falhas em produção, com longa vivência em uma operação crítica do setor de logística. Conheço o caminho completo de uma aplicação: código, pipeline, servidor, banco de dados e suporte.
+IT professional with more than 17 years of experience. I work with CI/CD, application servers, systems integration and production troubleshooting, with a long track record in a critical logistics operation. I know the full path of an application: code, pipeline, server, database and support.
 
-## O que eu faço
+## What I do
 
-- **DevOps e CI/CD:** pipelines em Jenkins (Groovy) e GitHub Actions, versionamento, qualidade de código e gestão de artefatos.
-- **Infraestrutura e middleware:** administração de Linux, Windows Server, Oracle WebLogic, Tomcat e Apache HTTP Server.
-- **Integração e ERP:** sustentação de ambientes com Oracle JD Edwards, Oracle BPEL, EDI, Apache ActiveMQ e serviços Spring Boot.
-- **Suporte e sustentação:** troubleshooting, análise de logs, consultas SQL, atuação em salas de crise, runbooks e planos de contingência.
-- **Configuração e mudanças:** governança de releases, rastreabilidade entre ambientes e práticas de ITIL.
+- **DevOps and CI/CD:** pipelines in Jenkins (Groovy) and GitHub Actions, version control, code quality and artifact management.
+- **Infrastructure and middleware:** administration of Linux, Windows Server, Oracle WebLogic, Tomcat and Apache HTTP Server.
+- **Integration and ERP:** support for environments running Oracle JD Edwards, Oracle BPEL, EDI, Apache ActiveMQ and Spring Boot services.
+- **Production support:** troubleshooting, log analysis, SQL queries, major incident response, runbooks and contingency plans.
+- **Configuration and change management:** release governance, traceability across environments and ITIL practices.
 
-## Resultados
+## Results
 
-- Liderei e executei a migração dos repositórios do GitLab on-premises para o GitHub.
-- Liderei e executei a migração do controle de versão de SVN para GitLab.
-- Conduzi a governança de releases de várias squads, passando de publicações diárias para janelas semanais, com menos conflitos e incidentes após o deploy.
-- Desenvolvi as pipelines de CI/CD em Groovy, com rastreabilidade de desenvolvimento a produção.
+- Led and carried out the migration of repositories from on-premises GitLab to GitHub.
+- Led and carried out the version control migration from SVN to GitLab.
+- Ran release governance for multiple squads, moving from daily releases to weekly windows, with fewer conflicts and post-deployment incidents.
+- Developed the CI/CD pipelines in Groovy, with traceability from development to production.
 
-## Projetos em destaque
+## Featured projects
 
-### [ToggleMaster](https://github.com/FIAP-PosTech-DevOps): infraestrutura, CI/CD e GitOps na AWS
+### [ToggleMaster](https://github.com/FIAP-PosTech-DevOps): infrastructure, CI/CD and GitOps on AWS
 
-Projeto em equipe da pós-graduação em DevOps e Arquitetura Cloud da FIAP. É uma plataforma de feature flags com 5 microsserviços em Go e Python, com ambientes de desenvolvimento, homologação e produção em Amazon EKS.
+Team project from the postgraduate program in DevOps and Cloud Architecture at FIAP, a Brazilian technology university. It is a feature flag platform with 5 microservices in Go and Python, with development, staging and production environments on Amazon EKS.
 
-**O que a FIAP forneceu:** o código inicial dos 5 microsserviços.
+**What FIAP provided:** the initial code of the 5 microservices.
 
-**O que eu fiz:** adaptei os serviços, com testes, imagens Docker e pipelines, e desenvolvi a maior parte da infraestrutura como código, da esteira e do GitOps.
+**What I did:** I adapted the services, adding tests, Docker images and pipelines, and built most of the infrastructure as code, the delivery pipeline and the GitOps setup.
 
-| Repositório | O que mostra |
+| Repository | What it shows |
 |---|---|
-| [toggle-master-infra](https://github.com/FIAP-PosTech-DevOps/toggle-master-infra) | Terraform modular (rede, EKS, bancos, mensageria) e workflows reutilizáveis do GitHub Actions |
-| [toggle-master-gitops](https://github.com/FIAP-PosTech-DevOps/toggle-master-gitops) | Manifestos Kustomize e deploy com ArgoCD nos três ambientes |
-| [toggle-master-backstage](https://github.com/FIAP-PosTech-DevOps/toggle-master-backstage) | Portal do desenvolvedor com Backstage |
-| Microsserviços | [auth](https://github.com/FIAP-PosTech-DevOps/auth-service), [flag](https://github.com/FIAP-PosTech-DevOps/flag-service), [targeting](https://github.com/FIAP-PosTech-DevOps/targeting-service), [evaluation](https://github.com/FIAP-PosTech-DevOps/evaluation-service) e [analytics](https://github.com/FIAP-PosTech-DevOps/analytics-service): código da FIAP, adaptado |
+| [toggle-master-infra](https://github.com/FIAP-PosTech-DevOps/toggle-master-infra) | Modular Terraform (network, EKS, databases, messaging) and reusable GitHub Actions workflows |
+| [toggle-master-gitops](https://github.com/FIAP-PosTech-DevOps/toggle-master-gitops) | Kustomize manifests and ArgoCD deployments across the three environments |
+| [toggle-master-backstage](https://github.com/FIAP-PosTech-DevOps/toggle-master-backstage) | Developer portal built with Backstage |
+| Microservices | [auth](https://github.com/FIAP-PosTech-DevOps/auth-service), [flag](https://github.com/FIAP-PosTech-DevOps/flag-service), [targeting](https://github.com/FIAP-PosTech-DevOps/targeting-service), [evaluation](https://github.com/FIAP-PosTech-DevOps/evaluation-service) and [analytics](https://github.com/FIAP-PosTech-DevOps/analytics-service): FIAP code, adapted |
 
-- **Segurança na pipeline:** SonarQube Cloud, Snyk e Trivy, com bloqueio em vulnerabilidades críticas
-- **Segredos:** OpenBao com External Secrets, e autenticação da pipeline na AWS por OIDC
-- **Promoção entre ambientes:** a imagem validada em homologação é a mesma que vai para produção, com aprovação
+- **Pipeline security:** SonarQube Cloud, Snyk and Trivy, blocking on critical vulnerabilities
+- **Secrets:** OpenBao with External Secrets, and pipeline authentication to AWS through OIDC
+- **Promotion between environments:** the image validated in staging is the same one that goes to production, with approval
 
 ### [AlertMonitoring](https://github.com/ProjetoDevSecOps/AlertMonitoring)
 
-Aplicação que monitora URLs e portas TCP e envia alertas por e-mail quando um serviço cai. O foco do projeto é a esteira DevSecOps construída em torno dela, em laboratório on-premises.
+Application that monitors URLs and TCP ports and sends email alerts when a service goes down. The focus of the project is the DevSecOps pipeline built around it, in an on-premises lab.
 
-- **Pipeline:** Jenkins, do checkout ao deploy
-- **Segurança:** OWASP Dependency-Check, SonarQube com Quality Gate e Trivy, que interrompe a pipeline em falhas altas ou críticas
-- **Entrega:** imagem Docker publicada no Nexus e deploy em Kubernetes
-- **Aplicação:** Java 21 e Spring Boot
+- **Pipeline:** Jenkins, from checkout to deployment
+- **Security:** OWASP Dependency-Check, SonarQube with a Quality Gate, and Trivy, which stops the pipeline on high or critical findings
+- **Delivery:** Docker image published to Nexus and deployed to Kubernetes
+- **Application:** Java 21 and Spring Boot
 
-## Tecnologias
+## Technologies
 
-| Área | Ferramentas |
+| Area | Tools |
 |---|---|
-| CI/CD e versionamento | Jenkins, GitHub Actions, GitLab, Git, SonarQube, Nexus, Maven, Gradle |
-| Infraestrutura | Linux, Windows Server, WebLogic, Tomcat, Apache, IIS, Docker, VMware, Proxmox |
-| Integração | Oracle JD Edwards (sustentação), Oracle BPEL, EDI, ActiveMQ, Spring Boot, SoapUI |
-| Bancos de dados | Oracle, PostgreSQL, SQL Server |
-| Observabilidade e segurança | Zabbix, Grafana, AppDynamics, OWASP Dependency-Check, OWASP ZAP |
-| Processos e scripts | ITIL, ServiceNow, Bash |
-| Projetos e laboratórios | AWS (EKS), Kubernetes, Terraform, ArgoCD, Kustomize, Trivy, Snyk, Backstage |
-| Conhecimentos complementares | Ansible, Azure, GCP, Python |
+| CI/CD and version control | Jenkins, GitHub Actions, GitLab, Git, SonarQube, Nexus, Maven, Gradle |
+| Infrastructure | Linux, Windows Server, WebLogic, Tomcat, Apache, IIS, Docker, VMware, Proxmox |
+| Integration | Oracle JD Edwards (environment support), Oracle BPEL, EDI, ActiveMQ, Spring Boot, SoapUI |
+| Databases | Oracle, PostgreSQL, SQL Server |
+| Observability and security | Zabbix, Grafana, AppDynamics, OWASP Dependency-Check, OWASP ZAP |
+| Processes and scripting | ITIL, ServiceNow, Bash |
+| Projects and labs | AWS (EKS), Kubernetes, Terraform, ArgoCD, Kustomize, Trivy, Snyk, Backstage |
+| Additional knowledge | Ansible, Azure, GCP, Python |
 
-## Formação e certificações
+## Education and certifications
 
-- Pós-graduação em DevOps e Arquitetura Cloud, FIAP (em andamento)
-- Graduação em Segurança Cibernética, Senac RS
+- Postgraduate program in DevOps and Cloud Architecture, FIAP (in progress)
+- Undergraduate degree in Cybersecurity, Senac RS
 - Oracle Cloud Infrastructure 2023
-- AWS Academy Graduate: Cloud Foundations e Cloud Security Foundations
+- AWS Academy Graduate: Cloud Foundations and Cloud Security Foundations
 - Scrum Foundation Professional Certification
