@@ -5,7 +5,7 @@
 **DevOps | Infraestrutura | Integração de Sistemas | Sustentação de Ambientes Críticos**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-tavares-da-silva-1a031026/)
-[![ToggleMaster](https://img.shields.io/badge/ToggleMaster-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://github.com/FIAP-PosTech-DevOps)
+[![ToggleMaster](https://img.shields.io/badge/ToggleMaster-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://github.com/topics/tech-challenge-fiap)
 [![AlertMonitoring](https://img.shields.io/badge/AlertMonitoring-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProjetoDevSecOps/AlertMonitoring)
 
 Profissional de TI com mais de 17 anos de experiência. Trabalho com CI/CD, servidores de aplicação, integrações entre sistemas e investigação de falhas em produção, com longa vivência em uma operação crítica do setor de logística. Conheço o caminho completo de uma aplicação: código, pipeline, servidor, banco de dados e suporte.
@@ -27,7 +27,7 @@ Profissional de TI com mais de 17 anos de experiência. Trabalho com CI/CD, serv
 
 ## Projetos em destaque
 
-### [ToggleMaster](https://github.com/FIAP-PosTech-DevOps): infraestrutura, CI/CD e GitOps na AWS
+### [ToggleMaster](https://github.com/topics/tech-challenge-fiap): infraestrutura, CI/CD e GitOps na AWS
 
 Projeto em equipe da pós-graduação em DevOps e Arquitetura Cloud da FIAP. É uma plataforma de feature flags com 5 microsserviços em Go e Python, com ambientes de desenvolvimento, homologação e produção em Amazon EKS.
 
