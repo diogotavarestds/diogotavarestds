@@ -1,5 +1,7 @@
 # Diogo Tavares da Silva
 
+**Português** | [English](https://github.com/diogotavarestds/diogotavarestds/blob/main/README.en.md)
+
 **DevOps | Infraestrutura | Integração de Sistemas | Sustentação de Ambientes Críticos**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-tavares-da-silva-1a031026/)
@@ -29,6 +31,7 @@ Profissional de TI com mais de 17 anos de experiência. Trabalho com CI/CD, serv
 Projeto em equipe da pós-graduação em DevOps e Arquitetura Cloud da FIAP. É uma plataforma de feature flags com 5 microsserviços em Go e Python, com ambientes de desenvolvimento, homologação e produção em Amazon EKS.
 
 **O que a FIAP forneceu:** o código inicial dos 5 microsserviços.
+
 **O que eu fiz:** adaptei os serviços, com testes, imagens Docker e pipelines, e desenvolvi a maior parte da infraestrutura como código, da esteira e do GitOps.
 
 | Repositório | O que mostra |
