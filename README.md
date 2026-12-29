@@ -5,7 +5,8 @@
 **DevOps | Infrastructure | Systems Integration | Critical Environment Support**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-tavares-da-silva-1a031026/)
-[![AlertMonitoring project](https://img.shields.io/badge/Project-AlertMonitoring-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProjetoDevSecOps/AlertMonitoring)
+[![ToggleMaster](https://img.shields.io/badge/ToggleMaster-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://github.com/FIAP-PosTech-DevOps)
+[![AlertMonitoring](https://img.shields.io/badge/AlertMonitoring-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProjetoDevSecOps/AlertMonitoring)
 
 IT professional with more than 17 years of experience. I work with CI/CD, application servers, systems integration and production troubleshooting, with a long track record in a critical logistics operation. I know the full path of an application: code, pipeline, server, database and support.
 
